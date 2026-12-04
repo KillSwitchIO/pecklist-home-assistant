@@ -14,6 +14,12 @@ matches `custom_components/pecklist/manifest.json`; the GitHub mirror publishes 
 - The card's edit dialog can move a task to another list (its subtasks go with it), and lists the
   task's subtasks: check them off, rename them, delete them, and add new ones.
 
+## 0.2.2 - 2026-12-03
+
+- The card's documentation link in the card picker goes to the card's README in this repository,
+  not to the archived `pecklist-card` repository. The README's install steps start with searching
+  for PeckList in HACS.
+
 ## 0.2.1 - 2026-11-19
 
 - Time zones named on tasks are loaded off the event loop. Loading a zone for the first time reads

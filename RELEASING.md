@@ -44,6 +44,22 @@ release is a plain `x.y.z` tag that matches `custom_components/pecklist/manifest
 8. Install the release on a Home Assistant through HACS and check that the integration loads and
    the lists show.
 
+## A patch while `main` holds unreleased features
+
+When `main` has features that aren't ready to ship, release the fix from a branch instead:
+
+1. Branch `release/x.y.x` from the last `x.y.z` tag (or reuse it), and put the fix there with the
+   version and a `CHANGELOG.md` heading for it. Rebuild the card bundle on that branch if the card
+   changed.
+2. Push the branch and wait for its GitLab pipeline, then tag its tip `x.y.z` and push the tag.
+   Only protected branches mirror to GitHub, but `*.*.*` tags are protected, so the tag does, and
+   the Release workflow runs on it.
+3. The **Validate** workflow runs on `main` only: start it by hand on the tag (**Run workflow**,
+   or `gh workflow run validate.yml --ref x.y.z`) for the HACS and hassfest run on the release.
+4. Land the same fix on `main` too, with the same `CHANGELOG.md` section as the release (between
+   **Unreleased** and the release before it), so the next release from `main` doesn't list it
+   again.
+
 ## If a release is bad
 
 Publish a fixed patch release. Do not delete or move a tag: HACS users may already have it.

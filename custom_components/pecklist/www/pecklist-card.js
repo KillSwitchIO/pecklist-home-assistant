@@ -1496,4 +1496,4 @@ var it=globalThis,at=it.ShadowRoot&&(it.ShadyCSS===void 0||it.ShadyCSS.nativeSha
 					</div>
 				</form>
 			</div>
-		`}};customElements.get("pecklist-card")||customElements.define("pecklist-card",zt);var Ot=window;Ot.customCards??=[];Ot.customCards.some(r=>r.type==="pecklist-card")||Ot.customCards.push({type:"pecklist-card",name:"PeckList",description:"Tasks from PeckList: at a glance, lists, an agenda, a calendar or a busy-day heatmap.",preview:!0,documentationURL:"https://github.com/KillSwitchIO/pecklist-card"});export{zt as PeckListCard,ke as TRAY_KEY};
+		`}};customElements.get("pecklist-card")||customElements.define("pecklist-card",zt);var Ot=window;Ot.customCards??=[];Ot.customCards.some(r=>r.type==="pecklist-card")||Ot.customCards.push({type:"pecklist-card",name:"PeckList",description:"Tasks from PeckList: at a glance, lists, an agenda, a calendar or a busy-day heatmap.",preview:!0,documentationURL:"https://github.com/KillSwitchIO/pecklist-home-assistant/blob/main/card/README.md"});export{zt as PeckListCard,ke as TRAY_KEY};
