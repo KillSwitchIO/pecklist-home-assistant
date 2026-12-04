@@ -21,11 +21,11 @@ It needs PeckList **0.10.0 or newer** (the task API) and Home Assistant **2026.9
 
 ## Install
 
-With [HACS](https://hacs.xyz):
+With [HACS](https://hacs.xyz): search for **PeckList**, download it, and restart Home Assistant.
 
-1. HACS > the three dots > **Custom repositories**. Add
-   `https://github.com/KillSwitchIO/pecklist-home-assistant` as an **Integration**.
-2. Find **PeckList** in HACS, download it, and restart Home Assistant.
+If the search doesn't find it (PeckList is waiting to join HACS's default list), add it as a custom
+repository first: HACS > the three dots > **Custom repositories**, add
+`https://github.com/KillSwitchIO/pecklist-home-assistant` as an **Integration**, then search again.
 
 By hand: copy `custom_components/pecklist` into the `custom_components` folder of your Home
 Assistant configuration, and restart.

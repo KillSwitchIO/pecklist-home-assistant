@@ -958,6 +958,6 @@ if (!registry.customCards.some((card) => card.type === 'pecklist-card')) {
 		name: 'PeckList',
 		description: 'Tasks from PeckList: at a glance, lists, an agenda or a busy-day heatmap.',
 		preview: true,
-		documentationURL: 'https://github.com/KillSwitchIO/pecklist-card',
+		documentationURL: 'https://github.com/KillSwitchIO/pecklist-home-assistant/blob/main/card/README.md',
 	});
 }
